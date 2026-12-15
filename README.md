@@ -92,17 +92,17 @@ flowchart LR
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Trợ lý tư vấn buổi tối", "B · Harbor Docs" hoặc "C · tên sản phẩm của bạn" -->
-- Link Google Sheet (quyền xem): <!-- Điền: link ở chế độ ai có link cũng xem được; làm bằng Excel thì ghi "Không dùng Google Sheets" -->
+- Họ và tên: Nguyễn Hải Anh
+- Mã học viên: 2A202603484
+- Lớp: K5-Track1
+- Bài đã chọn: A · Trợ lý tư vấn buổi tối
+- Link Google Sheet (quyền xem): Không dùng Google Sheets
 
 **Ba dòng trả lời nhà đầu tư** (viết ở Trạm 6, mỗi dòng một câu, có số):
 
-- Dòng 1 · Ai trả tiền, trả theo cái gì: <!-- Điền -->
-- Dòng 2 · Mỗi đơn vị có lãi không: <!-- Điền: con số chứng minh -->
-- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: <!-- Điền -->
+- Dòng 1 · Ai trả tiền, trả theo cái gì: Chủ trung tâm tiếng Anh trả từ túi nhân sự ca tối (đang chi 18 triệu/tháng cho 2 tư vấn viên) theo từng hội thoại AI tự xử lý xong, giá 6.000đ/hội thoại hoàn thành (12,6 triệu/tháng cho 2.100 hội thoại).
+- Dòng 2 · Mỗi đơn vị có lãi không: Có — chi phí đủ 4 lớp là 1.821đ/hội thoại hoàn thành (đã chia cho job hoàn thành), biên lãi gộp đạt 69,7%, và ngưỡng sống còn là containment 53,1% so với eval hiện tại 70,0% (dư 16,9 điểm phần trăm).
+- Dòng 3 · Gặp khách ở đâu, vì sao họ tin: Bán trực tiếp (Sales-led) với ngân sách CAC 105,3 triệu gấp 4,2 lần chi phí thật 25 triệu, nhúng thẳng vào Zalo OA/fanpage đúng lúc 21h tin nhắn tồn đọng; khách tin nhờ chỉ trả lời từ bảng thông tin đã duyệt, chuyển ca khó cho người và báo cáo tháng bằng số hội thoại, lịch học thử, chi phí.
 
 | Phần | Ở đâu |
 |---|---|
@@ -115,9 +115,10 @@ flowchart LR
 
 Đưa ONE-PAGER cho một bạn khác đọc 2 phút. Bạn ấy phải trả lời được, không hỏi lại quá 3 câu: bạn bán gì, cho ai, tính tiền theo đơn vị nào; mỗi đơn vị có lãi không, con số nào chứng minh; gặp khách ở đâu, vì sao kênh đó.
 
-- Người đọc: <!-- Điền: tên hoặc "bạn cùng lớp" -->
-- Trả lời được 3 câu mà không hỏi lại quá 3 câu: <!-- Điền: Có / Không -->
+- Người đọc: Bạn cùng lớp (K5-Track1)
+- Trả lời được 3 câu mà không hỏi lại quá 3 câu: Có
 
 | Câu bạn đọc hỏi lại | Bạn đã sửa gì trên ONE-PAGER |
 |---|---|
-| <!-- Điền --> | |
+| Hội thoại hoàn thành được đếm khi nào để tránh tranh cãi? | Bổ sung điều kiện "(không chuyển người, im lặng 24h)" ngay sau Value metric ở ô 2. |
+| Nếu doanh thu 484,6 USD/tháng nằm trong vùng chết thì sao vẫn chọn Sales-led? | Ghi rõ ngân sách CAC 105,3 triệu gấp 4,2 lần chi phí chốt khách thật 25 triệu ở ô 3. |
